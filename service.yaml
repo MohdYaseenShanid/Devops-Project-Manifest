@@ -1,10 +1,12 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: hello-kube-app-svc
+  # UPDATE: New name for the service
+  name: devops-project-svc
 spec:
   selector:
-    app: hello-kube-app
+    # UPDATE: This MUST match the deployment's 'app' label
+    app: devops-project-app
   ports:
     - protocol: TCP
       port: 80
